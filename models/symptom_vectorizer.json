@@ -1,0 +1,2429 @@
+{
+  "symptoms": [
+    {
+      "id": "chest_pain",
+      "name": "Chest Pain",
+      "snomed": "29857009",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "chest discomfort",
+        "chest pressure",
+        "crushing chest pain",
+        "angina",
+        "tightness in chest",
+        "substernal pain"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "name": "Shortness of Breath",
+      "snomed": "267036007",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 4.5,
+      "synonyms": [
+        "dyspnea",
+        "breathlessness",
+        "difficulty breathing",
+        "winded",
+        "labored breathing",
+        "can't catch breath"
+      ]
+    },
+    {
+      "id": "cough",
+      "name": "Cough",
+      "snomed": "49727002",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "hacking cough",
+        "persistent cough",
+        "dry cough",
+        "coughing"
+      ]
+    },
+    {
+      "id": "productive_cough",
+      "name": "Cough with Phlegm",
+      "snomed": "284523002",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "cough with phlegm",
+        "sputum production",
+        "chesty cough",
+        "mucus cough",
+        "phlegm"
+      ]
+    },
+    {
+      "id": "hemoptysis",
+      "name": "Coughing up Blood",
+      "snomed": "66857006",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "bloody sputum",
+        "blood in cough",
+        "spitting blood",
+        "hemoptysis"
+      ]
+    },
+    {
+      "id": "wheezing",
+      "name": "Wheezing",
+      "snomed": "56018004",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 2.2,
+      "synonyms": [
+        "whistling breath",
+        "audible wheeze",
+        "asthmatic wheeze"
+      ]
+    },
+    {
+      "id": "stridor",
+      "name": "High-Pitched Harsh Breathing",
+      "snomed": "70407001",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "harsh breathing",
+        "choking sound",
+        "crowing breath",
+        "noisy breathing",
+        "high-pitched breathing"
+      ]
+    },
+    {
+      "id": "sore_throat",
+      "name": "Sore Throat",
+      "snomed": "162397003",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.3,
+      "synonyms": [
+        "pharyngitis",
+        "throat irritation",
+        "pain swallowing",
+        "scratchy throat",
+        "throat pain"
+      ]
+    },
+    {
+      "id": "nasal_congestion",
+      "name": "Nasal Congestion",
+      "snomed": "68235000",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "stuffy nose",
+        "blocked nose",
+        "rhinorrhea",
+        "nasal blockage"
+      ]
+    },
+    {
+      "id": "runny_nose",
+      "name": "Runny Nose",
+      "snomed": "64531003",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.0,
+      "synonyms": [
+        "rhinorrhea",
+        "watery nasal discharge",
+        "nasal drip"
+      ]
+    },
+    {
+      "id": "sneezing",
+      "name": "Sneezing",
+      "snomed": "91175000",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 0.8,
+      "synonyms": [
+        "sternutation",
+        "frequent sneezing"
+      ]
+    },
+    {
+      "id": "chest_tightness",
+      "name": "Chest Tightness",
+      "snomed": "248596004",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 3.8,
+      "synonyms": [
+        "constricted chest",
+        "squeezing sensation",
+        "band around chest"
+      ]
+    },
+    {
+      "id": "pleuritic_chest_pain",
+      "name": "Sharp Chest Pain on Inhaling",
+      "snomed": "73934005",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 2.8,
+      "synonyms": [
+        "pain breathing in",
+        "pleuritic pain",
+        "sharp chest catch",
+        "pleurisy"
+      ]
+    },
+    {
+      "id": "rapid_breathing",
+      "name": "Rapid Breathing",
+      "snomed": "271823003",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 3.5,
+      "synonyms": [
+        "fast breathing",
+        "hyperventilation",
+        "tachypnea"
+      ]
+    },
+    {
+      "id": "cyanosis",
+      "name": "Bluish Lips or Fingertips",
+      "snomed": "3415004",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "blue skin",
+        "hypoxia signs",
+        "blue lips",
+        "asphyxia signs",
+        "cyanosis"
+      ]
+    },
+    {
+      "id": "hoarseness",
+      "name": "Hoarseness / Voice Loss",
+      "snomed": "50205001",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "dysphonia",
+        "raspy voice",
+        "lost voice"
+      ]
+    },
+    {
+      "id": "sinus_pain",
+      "name": "Sinus Pain / Pressure",
+      "snomed": "36971009",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "facial sinus ache",
+        "forehead pressure",
+        "maxillary tenderness"
+      ]
+    },
+    {
+      "id": "loss_of_smell",
+      "name": "Loss of Smell",
+      "snomed": "44169009",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "anosmia",
+        "cannot smell",
+        "diminished olfaction"
+      ]
+    },
+    {
+      "id": "loss_of_taste",
+      "name": "Loss of Taste",
+      "snomed": "89544007",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "ageusia",
+        "no taste",
+        "dysgeusia"
+      ]
+    },
+    {
+      "id": "shallow_breathing",
+      "name": "Shallow Breathing",
+      "snomed": "248586001",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 2.0,
+      "synonyms": [
+        "hypopnea",
+        "short breaths"
+      ]
+    },
+    {
+      "id": "orthopnea",
+      "name": "Shortness of Breath When Lying Flat",
+      "snomed": "70156005",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 4.0,
+      "synonyms": [
+        "pillow dyspnea",
+        "cannot breathe lying down",
+        "orthopnea"
+      ]
+    },
+    {
+      "id": "post_nasal_drip",
+      "name": "Post-Nasal Drip",
+      "snomed": "271790006",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 1.0,
+      "synonyms": [
+        "throat clearing",
+        "mucus in throat"
+      ]
+    },
+    {
+      "id": "bronchospasm",
+      "name": "Severe Airway Constriction",
+      "snomed": "4386001",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 4.5,
+      "synonyms": [
+        "asthma attack",
+        "tight airway"
+      ]
+    },
+    {
+      "id": "hiccups",
+      "name": "Persistent Hiccups",
+      "snomed": "73984000",
+      "category": "chest",
+      "redFlag": false,
+      "weight": 0.9,
+      "synonyms": [
+        "singultus",
+        "continuous hiccups"
+      ]
+    },
+    {
+      "id": "choking_sensation",
+      "name": "Choking Sensation",
+      "snomed": "248574000",
+      "category": "chest",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "globus",
+        "throat constriction",
+        "air hunger"
+      ]
+    },
+    {
+      "id": "headache",
+      "name": "Headache",
+      "snomed": "25064002",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "cephalea",
+        "head pain",
+        "throbbing head",
+        "cranial discomfort"
+      ]
+    },
+    {
+      "id": "thunderclap_headache",
+      "name": "Sudden Severe 'Thunderclap' Headache",
+      "snomed": "429210008",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "worst headache of life",
+        "explosive headache",
+        "subarachnoid headache",
+        "sudden intense head pain"
+      ]
+    },
+    {
+      "id": "dizziness",
+      "name": "Dizziness / Lightheadedness",
+      "snomed": "404640003",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.9,
+      "synonyms": [
+        "lightheaded",
+        "feeling faint",
+        "giddiness",
+        "unsteadiness"
+      ]
+    },
+    {
+      "id": "vertigo",
+      "name": "Dizziness (Room Spinning)",
+      "snomed": "399153001",
+      "category": "head",
+      "redFlag": false,
+      "weight": 2.3,
+      "synonyms": [
+        "room spinning",
+        "vestibular dizziness",
+        "loss of balance",
+        "spinning sensation"
+      ]
+    },
+    {
+      "id": "sudden_weakness",
+      "name": "Sudden Weakness or Numbness",
+      "snomed": "64572001",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "hemiparesis",
+        "one-sided weakness",
+        "arm drop",
+        "leg paralysis",
+        "stroke signs",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "facial_droop",
+      "name": "Facial Droop / Asymmetry",
+      "snomed": "247078008",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "drooping face",
+        "smile droop",
+        "Bell's palsy signs",
+        "facial paralysis"
+      ]
+    },
+    {
+      "id": "slurred_speech",
+      "name": "Slurred Speech / Aphasia",
+      "snomed": "87486003",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "dysarthria",
+        "cannot speak clearly",
+        "jumbled words",
+        "garbled speech",
+        "expressive aphasia"
+      ]
+    },
+    {
+      "id": "confusion",
+      "name": "Acute Confusion / Disorientation",
+      "snomed": "40917007",
+      "category": "head",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "altered mental status",
+        "delirium",
+        "mental fog",
+        "disoriented",
+        "memory blank"
+      ]
+    },
+    {
+      "id": "syncope",
+      "name": "Fainting or Loss of Consciousness",
+      "snomed": "271594007",
+      "category": "head",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "passed out",
+        "blackout",
+        "loss of consciousness",
+        "collapsed",
+        "syncope"
+      ]
+    },
+    {
+      "id": "seizure",
+      "name": "Seizure / Convulsion",
+      "snomed": "91175000",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "fits",
+        "epileptic episode",
+        "involuntary twitching",
+        "grand mal"
+      ]
+    },
+    {
+      "id": "blurred_vision",
+      "name": "Blurred Vision",
+      "snomed": "63102001",
+      "category": "head",
+      "redFlag": false,
+      "weight": 2.1,
+      "synonyms": [
+        "fuzzy vision",
+        "hazy sight",
+        "visual disturbance"
+      ]
+    },
+    {
+      "id": "double_vision",
+      "name": "Double Vision",
+      "snomed": "246736009",
+      "category": "head",
+      "redFlag": true,
+      "weight": 3.8,
+      "synonyms": [
+        "diplopia",
+        "seeing two images",
+        "ghost images"
+      ]
+    },
+    {
+      "id": "vision_loss",
+      "name": "Sudden Vision Loss",
+      "snomed": "397540003",
+      "category": "head",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "blind spot",
+        "dark curtain in vision",
+        "amaurosis fugax",
+        "loss of sight"
+      ]
+    },
+    {
+      "id": "light_sensitivity",
+      "name": "Sensitivity to Light",
+      "snomed": "271777001",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.7,
+      "synonyms": [
+        "photophobia",
+        "eyes hurt with light",
+        "bright light glare"
+      ]
+    },
+    {
+      "id": "sound_sensitivity",
+      "name": "Sensitivity to Sound",
+      "snomed": "162312002",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "phonophobia",
+        "noise discomfort",
+        "hyperacusis"
+      ]
+    },
+    {
+      "id": "stiff_neck",
+      "name": "Stiff Neck with Fever",
+      "snomed": "416973007",
+      "category": "head",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "cannot touch chin to chest",
+        "meningismus",
+        "neck stiffness",
+        "meningitis sign",
+        "nuchal rigidity"
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "name": "Ringing in Ears",
+      "snomed": "60862001",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.3,
+      "synonyms": [
+        "ear buzzing",
+        "ringing ears",
+        "tinnitus sound",
+        "tinnitus"
+      ]
+    },
+    {
+      "id": "ear_pain",
+      "name": "Ear Pain",
+      "snomed": "15885002",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "earache",
+        "middle ear ache",
+        "otalgia"
+      ]
+    },
+    {
+      "id": "memory_loss",
+      "name": "Recent Memory Loss / Amnesia",
+      "snomed": "48167000",
+      "category": "head",
+      "redFlag": false,
+      "weight": 2.5,
+      "synonyms": [
+        "amnesia",
+        "forgetting recent events"
+      ]
+    },
+    {
+      "id": "tremor",
+      "name": "Involuntary Hand Tremor",
+      "snomed": "26079004",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "shaking hands",
+        "shivering fingers",
+        "trembling"
+      ]
+    },
+    {
+      "id": "ataxia",
+      "name": "Loss of Balance or Coordination",
+      "snomed": "23023001",
+      "category": "head",
+      "redFlag": true,
+      "weight": 4.0,
+      "synonyms": [
+        "unsteady gait",
+        "stumbling",
+        "clumsiness",
+        "ataxia"
+      ]
+    },
+    {
+      "id": "scalp_tenderness",
+      "name": "Scalp Tenderness",
+      "snomed": "247413008",
+      "category": "head",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "temporal tenderness",
+        "pain brushing hair"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "name": "Heart Palpitations / Racing Pulse",
+      "snomed": "80313002",
+      "category": "cardio",
+      "redFlag": false,
+      "weight": 2.4,
+      "synonyms": [
+        "racing heart",
+        "skipping beats",
+        "fluttering heart",
+        "tachycardia"
+      ]
+    },
+    {
+      "id": "bradycardia",
+      "name": "Abnormally Slow Heart Rate",
+      "snomed": "48867003",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 3.9,
+      "synonyms": [
+        "slow pulse",
+        "heart beating sluggishly",
+        "bradycardia"
+      ]
+    },
+    {
+      "id": "radiating_arm_pain",
+      "name": "Pain Radiating to Left Arm / Jaw",
+      "snomed": "426396005",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "left arm tingling",
+        "jaw tightness",
+        "neck radiation",
+        "cardiac pain radiation"
+      ]
+    },
+    {
+      "id": "cold_sweat",
+      "name": "Profuse Cold Sweats",
+      "snomed": "415690000",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 4.5,
+      "synonyms": [
+        "clammy skin",
+        "diaphoresis",
+        "breaking out in cold sweat"
+      ]
+    },
+    {
+      "id": "edema_legs",
+      "name": "Swelling in Legs or Ankles",
+      "snomed": "267038008",
+      "category": "cardio",
+      "redFlag": false,
+      "weight": 2.2,
+      "synonyms": [
+        "puffy ankles",
+        "peripheral edema",
+        "swollen feet",
+        "fluid retention",
+        "pitting edema"
+      ]
+    },
+    {
+      "id": "hypertension_spike",
+      "name": "Severe Blood Pressure Spike",
+      "snomed": "706882009",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 4.6,
+      "synonyms": [
+        "hypertensive urgency",
+        "very high BP",
+        "pounding in temples",
+        ">180"
+      ]
+    },
+    {
+      "id": "hypotension_collapse",
+      "name": "Severe Low BP / Shock Signs",
+      "snomed": "45007003",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "circulatory shock",
+        "fainting collapse",
+        "very weak pulse"
+      ]
+    },
+    {
+      "id": "calf_pain_unilateral",
+      "name": "One-Sided Calf Pain and Swelling",
+      "snomed": "298711003",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 4.2,
+      "synonyms": [
+        "deep vein thrombosis sign",
+        "tender warm calf",
+        "leg clot sign",
+        "dvt sign"
+      ]
+    },
+    {
+      "id": "intermittent_claudication",
+      "name": "Leg Cramping with Walking",
+      "snomed": "69906004",
+      "category": "cardio",
+      "redFlag": false,
+      "weight": 1.7,
+      "synonyms": [
+        "vascular leg pain",
+        "claudication"
+      ]
+    },
+    {
+      "id": "neck_vein_distension",
+      "name": "Distended Neck Veins",
+      "snomed": "271597000",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 4.0,
+      "synonyms": [
+        "bulging neck veins",
+        "JVD sign"
+      ]
+    },
+    {
+      "id": "feeling_of_impending_doom",
+      "name": "Sense of Impending Doom",
+      "snomed": "271607001",
+      "category": "cardio",
+      "redFlag": true,
+      "weight": 4.2,
+      "synonyms": [
+        "overwhelming dread",
+        "cardiac premonition"
+      ]
+    },
+    {
+      "id": "irregular_pulse",
+      "name": "Irregular / Fluttering Heartbeat",
+      "snomed": "248650006",
+      "category": "cardio",
+      "redFlag": false,
+      "weight": 2.7,
+      "synonyms": [
+        "arrhythmia",
+        "atrial fibrillation signs",
+        "chaotic pulse"
+      ]
+    },
+    {
+      "id": "nausea",
+      "name": "Nausea",
+      "snomed": "422587007",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "queasiness",
+        "sick to stomach",
+        "upset stomach"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "name": "Vomiting",
+      "snomed": "422400008",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.9,
+      "synonyms": [
+        "emesis",
+        "throwing up",
+        "puking"
+      ]
+    },
+    {
+      "id": "hematemesis",
+      "name": "Vomiting Blood / 'Coffee Ground' Emesis",
+      "snomed": "249490001",
+      "category": "digestive",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "blood in vomit",
+        "coffee-ground vomit",
+        "GI bleed"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "name": "Abdominal Pain",
+      "snomed": "21522000",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 2.4,
+      "synonyms": [
+        "stomach ache",
+        "belly pain",
+        "gut pain",
+        "tummy ache"
+      ]
+    },
+    {
+      "id": "severe_acute_abdomen",
+      "name": "Sudden Severe 'Board-Like' Abdomen",
+      "snomed": "275323007",
+      "category": "digestive",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "rigid belly",
+        "peritonitis sign",
+        "acute surgical abdomen",
+        "excruciating stomach pain"
+      ]
+    },
+    {
+      "id": "rebound_tenderness_rlq",
+      "name": "Right Lower Belly Pain",
+      "snomed": "416940007",
+      "category": "digestive",
+      "redFlag": true,
+      "weight": 4.6,
+      "synonyms": [
+        "McBurney pain",
+        "RLQ tenderness",
+        "appendicitis sign",
+        "appendicitis"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "name": "Diarrhea",
+      "snomed": "62315008",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "loose motions",
+        "watery stool",
+        "frequent bowels"
+      ]
+    },
+    {
+      "id": "bloody_stool",
+      "name": "Blood in Stool or Dark Stool",
+      "snomed": "63007004",
+      "category": "digestive",
+      "redFlag": true,
+      "weight": 4.7,
+      "synonyms": [
+        "black tarry stool",
+        "rectal bleeding",
+        "melena",
+        "red blood in toilet",
+        "hematochezia"
+      ]
+    },
+    {
+      "id": "heartburn",
+      "name": "Heartburn / Acid Reflux",
+      "snomed": "698065002",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.3,
+      "synonyms": [
+        "acid reflux",
+        "GERD",
+        "indigestion",
+        "burning in chest after meals"
+      ]
+    },
+    {
+      "id": "difficulty_swallowing",
+      "name": "Difficulty Swallowing",
+      "snomed": "40739000",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 2.8,
+      "synonyms": [
+        "dysphagia",
+        "food stuck in throat",
+        "painful swallowing"
+      ]
+    },
+    {
+      "id": "loss_of_appetite",
+      "name": "Loss of Appetite",
+      "snomed": "249462004",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.3,
+      "synonyms": [
+        "anorexia",
+        "poor appetite",
+        "no desire to eat"
+      ]
+    },
+    {
+      "id": "bloating",
+      "name": "Abdominal Bloating / Distension",
+      "snomed": "249497003",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "gas",
+        "bloated stomach",
+        "fullness"
+      ]
+    },
+    {
+      "id": "constipation",
+      "name": "Constipation",
+      "snomed": "14760008",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "hard stool",
+        "infrequent bowel movements",
+        "straining"
+      ]
+    },
+    {
+      "id": "jaundice",
+      "name": "Yellow Skin or Eyes",
+      "snomed": "18165001",
+      "category": "digestive",
+      "redFlag": true,
+      "weight": 4.2,
+      "synonyms": [
+        "icterus",
+        "yellow sclera",
+        "liver jaundice",
+        "jaundice"
+      ]
+    },
+    {
+      "id": "cramping_abdominal",
+      "name": "Abdominal Cramping",
+      "snomed": "271681002",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "spasms in stomach",
+        "intestinal cramps"
+      ]
+    },
+    {
+      "id": "belching",
+      "name": "Excessive Belching / Burping",
+      "snomed": "30154009",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 0.8,
+      "synonyms": [
+        "eructation",
+        "burping"
+      ]
+    },
+    {
+      "id": "food_intolerance",
+      "name": "Food Intolerance / Reaction",
+      "snomed": "235719002",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "digestive discomfort after eating",
+        "food sensitivity"
+      ]
+    },
+    {
+      "id": "early_satiety",
+      "name": "Feeling Full Rapidly After Small Meals",
+      "snomed": "249479001",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "cannot finish meals",
+        "rapid fullness",
+        "feeling full rapidly"
+      ]
+    },
+    {
+      "id": "clay_colored_stool",
+      "name": "Pale / Clay-Colored Stool",
+      "snomed": "162086008",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 2.5,
+      "synonyms": [
+        "acholic stool",
+        "white stool",
+        "biliary blockage"
+      ]
+    },
+    {
+      "id": "dark_urine_liver",
+      "name": "Tea-Colored / Dark Brown Urine",
+      "snomed": "271661005",
+      "category": "digestive",
+      "redFlag": false,
+      "weight": 2.6,
+      "synonyms": [
+        "dark urine",
+        "bilirubin urine"
+      ]
+    },
+    {
+      "id": "fever",
+      "name": "Fever",
+      "snomed": "386661006",
+      "category": "general",
+      "redFlag": false,
+      "weight": 2.2,
+      "synonyms": [
+        "pyrexia",
+        "high temperature",
+        "febrile",
+        "burning up"
+      ]
+    },
+    {
+      "id": "high_fever_sepsis",
+      "name": "High Fever with Chills or Confusion",
+      "snomed": "40954005",
+      "category": "general",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "sepsis signs",
+        "hyperpyrexia",
+        "rigors with delirium",
+        "toxic appearance",
+        ">103\u00b0f"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "name": "Fatigue / Exhaustion",
+      "snomed": "84229001",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "lethargy",
+        "tiredness",
+        "exhaustion",
+        "low energy",
+        "malaise"
+      ]
+    },
+    {
+      "id": "chills",
+      "name": "Chills / Shivering",
+      "snomed": "43724002",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.7,
+      "synonyms": [
+        "rigors",
+        "shivering",
+        "feeling cold"
+      ]
+    },
+    {
+      "id": "body_pain",
+      "name": "Generalized Body Aches / Myalgia",
+      "snomed": "68962001",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "myalgia",
+        "muscle aches",
+        "all over pain",
+        "soreness"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "name": "Drenching Night Sweats",
+      "snomed": "42984000",
+      "category": "general",
+      "redFlag": false,
+      "weight": 2.2,
+      "synonyms": [
+        "soaking bedsheets",
+        "nocturnal diaphoresis"
+      ]
+    },
+    {
+      "id": "unexplained_weight_loss",
+      "name": "Unexplained Weight Loss",
+      "snomed": "89362005",
+      "category": "general",
+      "redFlag": false,
+      "weight": 2.5,
+      "synonyms": [
+        "rapid weight dropping",
+        "cachexia"
+      ]
+    },
+    {
+      "id": "swollen_lymph_nodes",
+      "name": "Swollen Glands or Lymph Nodes",
+      "snomed": "30746008",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "lymphadenopathy",
+        "lumps in neck",
+        "glands swollen"
+      ]
+    },
+    {
+      "id": "severe_dehydration",
+      "name": "Severe Dehydration and Parched Mouth",
+      "snomed": "34095006",
+      "category": "general",
+      "redFlag": true,
+      "weight": 4.2,
+      "synonyms": [
+        "extremely dry mouth",
+        "no tears",
+        "severe fluid loss",
+        "dizziness on standing",
+        "sunken eyes, parched"
+      ]
+    },
+    {
+      "id": "hypothermia",
+      "name": "Abnormally Low Body Temperature",
+      "snomed": "386689009",
+      "category": "general",
+      "redFlag": true,
+      "weight": 4.5,
+      "synonyms": [
+        "hypothermia",
+        "freezing body temp",
+        "cold skin",
+        "<95\u00b0f"
+      ]
+    },
+    {
+      "id": "anaphylaxis_allergy",
+      "name": "Sudden Face or Throat Swelling",
+      "snomed": "39579001",
+      "category": "general",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "angioedema",
+        "severe allergic reaction",
+        "swollen tongue",
+        "throat closing up",
+        "anaphylaxis"
+      ]
+    },
+    {
+      "id": "malaise",
+      "name": "General Feeling of Illness",
+      "snomed": "367391008",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.1,
+      "synonyms": [
+        "not feeling well",
+        "rundown",
+        "malaise"
+      ]
+    },
+    {
+      "id": "excessive_thirst",
+      "name": "Excessive Constant Thirst",
+      "snomed": "17244005",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.7,
+      "synonyms": [
+        "polydipsia",
+        "unquenchable thirst",
+        "diabetic symptom"
+      ]
+    },
+    {
+      "id": "excessive_hunger",
+      "name": "Excessive Constant Hunger",
+      "snomed": "249473004",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "polyphagia",
+        "constant hunger"
+      ]
+    },
+    {
+      "id": "delayed_healing",
+      "name": "Slow-Healing Sores / Wounds",
+      "snomed": "271618001",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "cuts won't heal",
+        "diabetic ulcer"
+      ]
+    },
+    {
+      "id": "heat_intolerance",
+      "name": "Heat Intolerance",
+      "snomed": "78286007",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "cannot stand warmth",
+        "hyperthyroid sign"
+      ]
+    },
+    {
+      "id": "cold_intolerance",
+      "name": "Cold Intolerance",
+      "snomed": "36417006",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "always freezing",
+        "hypothyroid sign"
+      ]
+    },
+    {
+      "id": "generalized_weakness",
+      "name": "Generalized Asthenia / Weakness",
+      "snomed": "13791008",
+      "category": "general",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "total body weakness",
+        "frailty",
+        "asthenia"
+      ]
+    },
+    {
+      "id": "painful_urination",
+      "name": "Painful or Burning Urination",
+      "snomed": "49650001",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 2.0,
+      "synonyms": [
+        "burning pee",
+        "dysuria",
+        "stinging during urination"
+      ]
+    },
+    {
+      "id": "frequent_urination",
+      "name": "Frequent Urination",
+      "snomed": "162116003",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "peeing often",
+        "urinary frequency",
+        "pollakiuria",
+        "frequency"
+      ]
+    },
+    {
+      "id": "blood_in_urine",
+      "name": "Blood in Urine",
+      "snomed": "34436003",
+      "category": "urinary",
+      "redFlag": true,
+      "weight": 4.2,
+      "synonyms": [
+        "pink urine",
+        "hematuria",
+        "red urine"
+      ]
+    },
+    {
+      "id": "inability_to_urinate",
+      "name": "Inability to Urinate",
+      "snomed": "28442001",
+      "category": "urinary",
+      "redFlag": true,
+      "weight": 4.6,
+      "synonyms": [
+        "acute urinary retention",
+        "bladder fullness cannot pee",
+        "retention"
+      ]
+    },
+    {
+      "id": "flank_pain_severe",
+      "name": "Severe Kidney or Flank Pain",
+      "snomed": "247355005",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 3.4,
+      "synonyms": [
+        "kidney stone pain",
+        "lobar colic",
+        "back flank pain",
+        "renal colic"
+      ]
+    },
+    {
+      "id": "urinary_urgency",
+      "name": "Sudden Urinary Urgency",
+      "snomed": "75088002",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "cannot hold urine",
+        "rush to bathroom"
+      ]
+    },
+    {
+      "id": "cloudy_urine",
+      "name": "Foul-Smelling / Cloudy Urine",
+      "snomed": "271660006",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "turbid urine",
+        "smelly pee"
+      ]
+    },
+    {
+      "id": "incontinence",
+      "name": "Urinary Incontinence / Leaking",
+      "snomed": "165232002",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.8,
+      "synonyms": [
+        "leaking bladder",
+        "enuresis"
+      ]
+    },
+    {
+      "id": "nocturia",
+      "name": "Waking Often at Night to Urinate",
+      "snomed": "68853009",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.3,
+      "synonyms": [
+        "nighttime urination",
+        "nocturia"
+      ]
+    },
+    {
+      "id": "decreased_urine_output",
+      "name": "Very Low Urine Output",
+      "snomed": "83128009",
+      "category": "urinary",
+      "redFlag": true,
+      "weight": 4.3,
+      "synonyms": [
+        "oliguria",
+        "anuria",
+        "scant urine",
+        "kidney failure sign"
+      ]
+    },
+    {
+      "id": "pelvic_pain",
+      "name": "Lower Pelvic Discomfort",
+      "snomed": "274667000",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 2.0,
+      "synonyms": [
+        "suprapubic ache",
+        "lower pelvis pressure"
+      ]
+    },
+    {
+      "id": "foamy_urine",
+      "name": "Frothy / Foamy Urine",
+      "snomed": "271662003",
+      "category": "urinary",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "bubbles in urine",
+        "proteinuria indicator"
+      ]
+    },
+    {
+      "id": "joint_pain",
+      "name": "Joint Pain or Aches",
+      "snomed": "57676002",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.7,
+      "synonyms": [
+        "arthralgia",
+        "aching joints",
+        "knee pain",
+        "elbow ache"
+      ]
+    },
+    {
+      "id": "joint_swelling",
+      "name": "Hot, Red, or Swollen Joint",
+      "snomed": "271771009",
+      "category": "musculoskeletal",
+      "redFlag": true,
+      "weight": 3.8,
+      "synonyms": [
+        "inflamed joint",
+        "gout attack",
+        "effusion",
+        "septic arthritis"
+      ]
+    },
+    {
+      "id": "back_pain",
+      "name": "Lower Back Pain",
+      "snomed": "279039007",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.9,
+      "synonyms": [
+        "lumbago",
+        "lumbar strain",
+        "sore back"
+      ]
+    },
+    {
+      "id": "cauda_equina_signs",
+      "name": "Severe Back Pain with Numbness",
+      "snomed": "70487006",
+      "category": "musculoskeletal",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "saddle anesthesia",
+        "groin numbness",
+        "loss of sphincter control",
+        "cauda equina"
+      ]
+    },
+    {
+      "id": "neck_pain",
+      "name": "Neck Pain",
+      "snomed": "81680005",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "cervicalgia",
+        "crick in neck"
+      ]
+    },
+    {
+      "id": "muscle_spasms",
+      "name": "Severe Muscle Spasms / Cramps",
+      "snomed": "56879007",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "charley horse",
+        "muscle cramps"
+      ]
+    },
+    {
+      "id": "inability_to_bear_weight",
+      "name": "Inability to Bear Weight on Leg",
+      "snomed": "282145008",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 2.9,
+      "synonyms": [
+        "cannot walk",
+        "limping severely",
+        "fracture suspicion"
+      ]
+    },
+    {
+      "id": "limb_deformity",
+      "name": "Visible Bone / Joint Deformity",
+      "snomed": "271612000",
+      "category": "musculoskeletal",
+      "redFlag": true,
+      "weight": 4.8,
+      "synonyms": [
+        "broken bone",
+        "dislocated shoulder",
+        "compound fracture"
+      ]
+    },
+    {
+      "id": "morning_stiffness",
+      "name": "Morning Stiffness > 1 Hour",
+      "snomed": "249916002",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.5,
+      "synonyms": [
+        "stiff joints in am",
+        "rheumatoid sign"
+      ]
+    },
+    {
+      "id": "shoulder_pain",
+      "name": "Shoulder Pain",
+      "snomed": "45326000",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "rotator cuff pain",
+        "frozen shoulder"
+      ]
+    },
+    {
+      "id": "muscle_wasting",
+      "name": "Muscle Wasting / Atrophy",
+      "snomed": "86080006",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 2.1,
+      "synonyms": [
+        "loss of muscle bulk",
+        "atrophy"
+      ]
+    },
+    {
+      "id": "gait_instability",
+      "name": "Difficulty Walking / Stumbling",
+      "snomed": "282188007",
+      "category": "musculoskeletal",
+      "redFlag": false,
+      "weight": 2.4,
+      "synonyms": [
+        "loss of balance walking",
+        "shuffling gait"
+      ]
+    },
+    {
+      "id": "skin_rash",
+      "name": "Skin Rash / Eruption",
+      "snomed": "271807003",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 1.4,
+      "synonyms": [
+        "exanthem",
+        "dermatitis",
+        "breakout"
+      ]
+    },
+    {
+      "id": "petechiae_purpura",
+      "name": "Dark Purple Skin Spots",
+      "snomed": "271813007",
+      "category": "dermatological",
+      "redFlag": true,
+      "weight": 5.0,
+      "synonyms": [
+        "glass test positive",
+        "meningococcal rash",
+        "purpuric spots",
+        "petechiae",
+        "purpura"
+      ]
+    },
+    {
+      "id": "itching_pruritus",
+      "name": "Severe Itching",
+      "snomed": "418290006",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 1.2,
+      "synonyms": [
+        "pruritus",
+        "itchy skin"
+      ]
+    },
+    {
+      "id": "hives_urticaria",
+      "name": "Hives or Raised Welts",
+      "snomed": "126485001",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 2.0,
+      "synonyms": [
+        "nettle rash",
+        "wheals",
+        "urticaria"
+      ]
+    },
+    {
+      "id": "skin_ulcer",
+      "name": "Open Skin Ulcer / Sore",
+      "snomed": "422587007",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 2.0,
+      "synonyms": [
+        "pressure sore",
+        "diabetic foot ulcer"
+      ]
+    },
+    {
+      "id": "blisters",
+      "name": "Widespread Skin Blistering",
+      "snomed": "247464001",
+      "category": "dermatological",
+      "redFlag": true,
+      "weight": 4.1,
+      "synonyms": [
+        "bullae",
+        "peeling skin",
+        "Stevens-Johnson sign"
+      ]
+    },
+    {
+      "id": "cellulitis_redness",
+      "name": "Spreading Hot Red Skin",
+      "snomed": "38542008",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 3.0,
+      "synonyms": [
+        "cellulitis",
+        "streaking redness",
+        "warm red patch"
+      ]
+    },
+    {
+      "id": "bruising_easy",
+      "name": "Unexplained Easy Bruising",
+      "snomed": "271814001",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 2.1,
+      "synonyms": [
+        "hematoma",
+        "black and blue marks",
+        "ecchymosis"
+      ]
+    },
+    {
+      "id": "pale_skin",
+      "name": "Pale or Ashy Skin",
+      "snomed": "267029006",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 1.6,
+      "synonyms": [
+        "pallor",
+        "washed out appearance",
+        "anemic look"
+      ]
+    },
+    {
+      "id": "dry_cracked_skin",
+      "name": "Excessive Dry Skin",
+      "snomed": "16386004",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 0.8,
+      "synonyms": [
+        "xerosis",
+        "flaking skin"
+      ]
+    },
+    {
+      "id": "dark_mole_changes",
+      "name": "Changing / Bleeding Mole",
+      "snomed": "271758003",
+      "category": "dermatological",
+      "redFlag": false,
+      "weight": 2.8,
+      "synonyms": [
+        "melanoma ABCD sign",
+        "irregular border mole"
+      ]
+    }
+  ],
+  "symptom_count": 132,
+  "synonym_lookup": {
+    "chest pain": "chest_pain",
+    "chest discomfort": "chest_pain",
+    "chest pressure": "chest_pain",
+    "crushing chest pain": "chest_pain",
+    "angina": "chest_pain",
+    "tightness in chest": "chest_pain",
+    "substernal pain": "chest_pain",
+    "shortness of breath": "shortness_of_breath",
+    "dyspnea": "shortness_of_breath",
+    "breathlessness": "shortness_of_breath",
+    "difficulty breathing": "shortness_of_breath",
+    "winded": "shortness_of_breath",
+    "labored breathing": "shortness_of_breath",
+    "can't catch breath": "shortness_of_breath",
+    "cough": "cough",
+    "hacking cough": "cough",
+    "persistent cough": "cough",
+    "dry cough": "cough",
+    "coughing": "cough",
+    "productive cough (phlegm)": "productive_cough",
+    "productive cough": "productive_cough",
+    "cough with phlegm": "productive_cough",
+    "sputum production": "productive_cough",
+    "chesty cough": "productive_cough",
+    "mucus cough": "productive_cough",
+    "coughing up blood (hemoptysis)": "hemoptysis",
+    "hemoptysis": "hemoptysis",
+    "bloody sputum": "hemoptysis",
+    "blood in cough": "hemoptysis",
+    "spitting blood": "hemoptysis",
+    "wheezing": "wheezing",
+    "whistling breath": "wheezing",
+    "audible wheeze": "wheezing",
+    "asthmatic wheeze": "wheezing",
+    "stridor (high-pitched breathing)": "stridor",
+    "stridor": "stridor",
+    "harsh breathing": "stridor",
+    "choking sound": "stridor",
+    "crowing breath": "stridor",
+    "noisy breathing": "stridor",
+    "sore throat": "sore_throat",
+    "pharyngitis": "sore_throat",
+    "throat irritation": "sore_throat",
+    "pain swallowing": "sore_throat",
+    "scratchy throat": "sore_throat",
+    "throat pain": "sore_throat",
+    "nasal congestion": "nasal_congestion",
+    "stuffy nose": "nasal_congestion",
+    "blocked nose": "nasal_congestion",
+    "rhinorrhea": "runny_nose",
+    "nasal blockage": "nasal_congestion",
+    "runny nose (rhinorrhea)": "runny_nose",
+    "runny nose": "runny_nose",
+    "watery nasal discharge": "runny_nose",
+    "nasal drip": "runny_nose",
+    "sneezing": "sneezing",
+    "sternutation": "sneezing",
+    "frequent sneezing": "sneezing",
+    "chest tightness": "chest_tightness",
+    "constricted chest": "chest_tightness",
+    "squeezing sensation": "chest_tightness",
+    "band around chest": "chest_tightness",
+    "sharp pain on inhaling (pleurisy)": "pleuritic_chest_pain",
+    "pleuritic chest pain": "pleuritic_chest_pain",
+    "pain breathing in": "pleuritic_chest_pain",
+    "pleuritic pain": "pleuritic_chest_pain",
+    "sharp chest catch": "pleuritic_chest_pain",
+    "rapid breathing (tachypnea)": "rapid_breathing",
+    "rapid breathing": "rapid_breathing",
+    "fast breathing": "rapid_breathing",
+    "hyperventilation": "rapid_breathing",
+    "tachypnea": "rapid_breathing",
+    "bluish lips / fingertips (cyanosis)": "cyanosis",
+    "cyanosis": "cyanosis",
+    "blue skin": "cyanosis",
+    "hypoxia signs": "cyanosis",
+    "blue lips": "cyanosis",
+    "asphyxia signs": "cyanosis",
+    "hoarseness / voice loss": "hoarseness",
+    "hoarseness": "hoarseness",
+    "dysphonia": "hoarseness",
+    "raspy voice": "hoarseness",
+    "lost voice": "hoarseness",
+    "sinus pain / pressure": "sinus_pain",
+    "sinus pain": "sinus_pain",
+    "facial sinus ache": "sinus_pain",
+    "forehead pressure": "sinus_pain",
+    "maxillary tenderness": "sinus_pain",
+    "loss of smell (anosmia)": "loss_of_smell",
+    "loss of smell": "loss_of_smell",
+    "anosmia": "loss_of_smell",
+    "cannot smell": "loss_of_smell",
+    "diminished olfaction": "loss_of_smell",
+    "loss of taste (ageusia)": "loss_of_taste",
+    "loss of taste": "loss_of_taste",
+    "ageusia": "loss_of_taste",
+    "no taste": "loss_of_taste",
+    "dysgeusia": "loss_of_taste",
+    "shallow breathing": "shallow_breathing",
+    "hypopnea": "shallow_breathing",
+    "short breaths": "shallow_breathing",
+    "breathlessness lying flat (orthopnea)": "orthopnea",
+    "orthopnea": "orthopnea",
+    "pillow dyspnea": "orthopnea",
+    "cannot breathe lying down": "orthopnea",
+    "post-nasal drip": "post_nasal_drip",
+    "post nasal drip": "post_nasal_drip",
+    "throat clearing": "post_nasal_drip",
+    "mucus in throat": "post_nasal_drip",
+    "severe airway constriction": "bronchospasm",
+    "bronchospasm": "bronchospasm",
+    "asthma attack": "bronchospasm",
+    "tight airway": "bronchospasm",
+    "persistent hiccups": "hiccups",
+    "hiccups": "hiccups",
+    "singultus": "hiccups",
+    "continuous hiccups": "hiccups",
+    "choking sensation": "choking_sensation",
+    "globus": "choking_sensation",
+    "throat constriction": "choking_sensation",
+    "air hunger": "choking_sensation",
+    "headache": "headache",
+    "cephalea": "headache",
+    "head pain": "headache",
+    "throbbing head": "headache",
+    "cranial discomfort": "headache",
+    "sudden severe 'thunderclap' headache": "thunderclap_headache",
+    "thunderclap headache": "thunderclap_headache",
+    "worst headache of life": "thunderclap_headache",
+    "explosive headache": "thunderclap_headache",
+    "subarachnoid headache": "thunderclap_headache",
+    "sudden intense head pain": "thunderclap_headache",
+    "dizziness / lightheadedness": "dizziness",
+    "dizziness": "dizziness",
+    "lightheaded": "dizziness",
+    "feeling faint": "dizziness",
+    "giddiness": "dizziness",
+    "unsteadiness": "dizziness",
+    "vertigo (spinning sensation)": "vertigo",
+    "vertigo": "vertigo",
+    "room spinning": "vertigo",
+    "vestibular dizziness": "vertigo",
+    "loss of balance": "vertigo",
+    "sudden weakness / numbness (unilateral)": "sudden_weakness",
+    "sudden weakness": "sudden_weakness",
+    "hemiparesis": "sudden_weakness",
+    "one-sided weakness": "sudden_weakness",
+    "arm drop": "sudden_weakness",
+    "leg paralysis": "sudden_weakness",
+    "stroke signs": "sudden_weakness",
+    "facial droop / asymmetry": "facial_droop",
+    "facial droop": "facial_droop",
+    "drooping face": "facial_droop",
+    "smile droop": "facial_droop",
+    "bell's palsy signs": "facial_droop",
+    "facial paralysis": "facial_droop",
+    "slurred speech / aphasia": "slurred_speech",
+    "slurred speech": "slurred_speech",
+    "dysarthria": "slurred_speech",
+    "cannot speak clearly": "slurred_speech",
+    "jumbled words": "slurred_speech",
+    "garbled speech": "slurred_speech",
+    "expressive aphasia": "slurred_speech",
+    "acute confusion / disorientation": "confusion",
+    "confusion": "confusion",
+    "altered mental status": "confusion",
+    "delirium": "confusion",
+    "mental fog": "confusion",
+    "disoriented": "confusion",
+    "memory blank": "confusion",
+    "fainting / loss of consciousness (syncope)": "syncope",
+    "syncope": "syncope",
+    "passed out": "syncope",
+    "blackout": "syncope",
+    "loss of consciousness": "syncope",
+    "collapsed": "syncope",
+    "seizure / convulsion": "seizure",
+    "seizure": "seizure",
+    "fits": "seizure",
+    "epileptic episode": "seizure",
+    "involuntary twitching": "seizure",
+    "grand mal": "seizure",
+    "blurred vision": "blurred_vision",
+    "fuzzy vision": "blurred_vision",
+    "hazy sight": "blurred_vision",
+    "visual disturbance": "blurred_vision",
+    "double vision (diplopia)": "double_vision",
+    "double vision": "double_vision",
+    "diplopia": "double_vision",
+    "seeing two images": "double_vision",
+    "ghost images": "double_vision",
+    "sudden vision loss": "vision_loss",
+    "vision loss": "vision_loss",
+    "blind spot": "vision_loss",
+    "dark curtain in vision": "vision_loss",
+    "amaurosis fugax": "vision_loss",
+    "loss of sight": "vision_loss",
+    "sensitivity to light (photophobia)": "light_sensitivity",
+    "light sensitivity": "light_sensitivity",
+    "photophobia": "light_sensitivity",
+    "eyes hurt with light": "light_sensitivity",
+    "bright light glare": "light_sensitivity",
+    "sensitivity to sound (phonophobia)": "sound_sensitivity",
+    "sound sensitivity": "sound_sensitivity",
+    "phonophobia": "sound_sensitivity",
+    "noise discomfort": "sound_sensitivity",
+    "hyperacusis": "sound_sensitivity",
+    "stiff neck with fever (nuchal rigidity)": "stiff_neck",
+    "stiff neck": "stiff_neck",
+    "cannot touch chin to chest": "stiff_neck",
+    "meningismus": "stiff_neck",
+    "neck stiffness": "stiff_neck",
+    "meningitis sign": "stiff_neck",
+    "ringing in ears (tinnitus)": "tinnitus",
+    "tinnitus": "tinnitus",
+    "ear buzzing": "tinnitus",
+    "ringing ears": "tinnitus",
+    "tinnitus sound": "tinnitus",
+    "ear pain (otalgia)": "ear_pain",
+    "ear pain": "ear_pain",
+    "earache": "ear_pain",
+    "middle ear ache": "ear_pain",
+    "otalgia": "ear_pain",
+    "recent memory loss / amnesia": "memory_loss",
+    "memory loss": "memory_loss",
+    "amnesia": "memory_loss",
+    "forgetting recent events": "memory_loss",
+    "involuntary hand tremor": "tremor",
+    "tremor": "tremor",
+    "shaking hands": "tremor",
+    "shivering fingers": "tremor",
+    "trembling": "tremor",
+    "loss of coordination (ataxia)": "ataxia",
+    "ataxia": "ataxia",
+    "unsteady gait": "ataxia",
+    "stumbling": "ataxia",
+    "clumsiness": "ataxia",
+    "scalp tenderness": "scalp_tenderness",
+    "temporal tenderness": "scalp_tenderness",
+    "pain brushing hair": "scalp_tenderness",
+    "heart palpitations / racing pulse": "palpitations",
+    "palpitations": "palpitations",
+    "racing heart": "palpitations",
+    "skipping beats": "palpitations",
+    "fluttering heart": "palpitations",
+    "tachycardia": "palpitations",
+    "very slow heart rate (bradycardia)": "bradycardia",
+    "bradycardia": "bradycardia",
+    "slow pulse": "bradycardia",
+    "heart beating sluggishly": "bradycardia",
+    "pain radiating to left arm / jaw": "radiating_arm_pain",
+    "radiating arm pain": "radiating_arm_pain",
+    "left arm tingling": "radiating_arm_pain",
+    "jaw tightness": "radiating_arm_pain",
+    "neck radiation": "radiating_arm_pain",
+    "cardiac pain radiation": "radiating_arm_pain",
+    "profuse cold sweats (diaphoresis)": "cold_sweat",
+    "cold sweat": "cold_sweat",
+    "clammy skin": "cold_sweat",
+    "diaphoresis": "cold_sweat",
+    "breaking out in cold sweat": "cold_sweat",
+    "swelling in legs / ankles (pitting edema)": "edema_legs",
+    "edema legs": "edema_legs",
+    "puffy ankles": "edema_legs",
+    "peripheral edema": "edema_legs",
+    "swollen feet": "edema_legs",
+    "fluid retention": "edema_legs",
+    "severe blood pressure spike (>180)": "hypertension_spike",
+    "hypertension spike": "hypertension_spike",
+    "hypertensive urgency": "hypertension_spike",
+    "very high bp": "hypertension_spike",
+    "pounding in temples": "hypertension_spike",
+    "severe low bp / shock signs": "hypotension_collapse",
+    "hypotension collapse": "hypotension_collapse",
+    "circulatory shock": "hypotension_collapse",
+    "fainting collapse": "hypotension_collapse",
+    "very weak pulse": "hypotension_collapse",
+    "one-sided calf swelling & pain (dvt sign)": "calf_pain_unilateral",
+    "calf pain unilateral": "calf_pain_unilateral",
+    "deep vein thrombosis sign": "calf_pain_unilateral",
+    "tender warm calf": "calf_pain_unilateral",
+    "leg clot sign": "calf_pain_unilateral",
+    "leg cramping with walking": "intermittent_claudication",
+    "intermittent claudication": "intermittent_claudication",
+    "vascular leg pain": "intermittent_claudication",
+    "claudication": "intermittent_claudication",
+    "distended neck veins": "neck_vein_distension",
+    "neck vein distension": "neck_vein_distension",
+    "bulging neck veins": "neck_vein_distension",
+    "jvd sign": "neck_vein_distension",
+    "sense of impending doom": "feeling_of_impending_doom",
+    "feeling of impending doom": "feeling_of_impending_doom",
+    "overwhelming dread": "feeling_of_impending_doom",
+    "cardiac premonition": "feeling_of_impending_doom",
+    "irregular / fluttering heartbeat": "irregular_pulse",
+    "irregular pulse": "irregular_pulse",
+    "arrhythmia": "irregular_pulse",
+    "atrial fibrillation signs": "irregular_pulse",
+    "chaotic pulse": "irregular_pulse",
+    "nausea": "nausea",
+    "queasiness": "nausea",
+    "sick to stomach": "nausea",
+    "upset stomach": "nausea",
+    "vomiting": "vomiting",
+    "emesis": "vomiting",
+    "throwing up": "vomiting",
+    "puking": "vomiting",
+    "vomiting blood / 'coffee ground' emesis": "hematemesis",
+    "hematemesis": "hematemesis",
+    "blood in vomit": "hematemesis",
+    "coffee-ground vomit": "hematemesis",
+    "gi bleed": "hematemesis",
+    "abdominal pain": "abdominal_pain",
+    "stomach ache": "abdominal_pain",
+    "belly pain": "abdominal_pain",
+    "gut pain": "abdominal_pain",
+    "tummy ache": "abdominal_pain",
+    "sudden severe 'board-like' abdomen": "severe_acute_abdomen",
+    "severe acute abdomen": "severe_acute_abdomen",
+    "rigid belly": "severe_acute_abdomen",
+    "peritonitis sign": "severe_acute_abdomen",
+    "acute surgical abdomen": "severe_acute_abdomen",
+    "excruciating stomach pain": "severe_acute_abdomen",
+    "right lower belly pain (appendicitis)": "rebound_tenderness_rlq",
+    "rebound tenderness rlq": "rebound_tenderness_rlq",
+    "mcburney pain": "rebound_tenderness_rlq",
+    "rlq tenderness": "rebound_tenderness_rlq",
+    "appendicitis sign": "rebound_tenderness_rlq",
+    "diarrhea": "diarrhea",
+    "loose motions": "diarrhea",
+    "watery stool": "diarrhea",
+    "frequent bowels": "diarrhea",
+    "blood in stool (melena / hematochezia)": "bloody_stool",
+    "bloody stool": "bloody_stool",
+    "black tarry stool": "bloody_stool",
+    "rectal bleeding": "bloody_stool",
+    "melena": "bloody_stool",
+    "red blood in toilet": "bloody_stool",
+    "heartburn / acid reflux": "heartburn",
+    "heartburn": "heartburn",
+    "acid reflux": "heartburn",
+    "gerd": "heartburn",
+    "indigestion": "heartburn",
+    "burning in chest after meals": "heartburn",
+    "difficulty swallowing (dysphagia)": "difficulty_swallowing",
+    "difficulty swallowing": "difficulty_swallowing",
+    "dysphagia": "difficulty_swallowing",
+    "food stuck in throat": "difficulty_swallowing",
+    "painful swallowing": "difficulty_swallowing",
+    "loss of appetite (anorexia)": "loss_of_appetite",
+    "loss of appetite": "loss_of_appetite",
+    "anorexia": "loss_of_appetite",
+    "poor appetite": "loss_of_appetite",
+    "no desire to eat": "loss_of_appetite",
+    "abdominal bloating / distension": "bloating",
+    "bloating": "bloating",
+    "gas": "bloating",
+    "bloated stomach": "bloating",
+    "fullness": "bloating",
+    "constipation": "constipation",
+    "hard stool": "constipation",
+    "infrequent bowel movements": "constipation",
+    "straining": "constipation",
+    "yellow skin / eyes (jaundice)": "jaundice",
+    "jaundice": "jaundice",
+    "icterus": "jaundice",
+    "yellow sclera": "jaundice",
+    "liver jaundice": "jaundice",
+    "abdominal cramping": "cramping_abdominal",
+    "cramping abdominal": "cramping_abdominal",
+    "spasms in stomach": "cramping_abdominal",
+    "intestinal cramps": "cramping_abdominal",
+    "excessive belching / burping": "belching",
+    "belching": "belching",
+    "eructation": "belching",
+    "burping": "belching",
+    "food intolerance / reaction": "food_intolerance",
+    "food intolerance": "food_intolerance",
+    "digestive discomfort after eating": "food_intolerance",
+    "food sensitivity": "food_intolerance",
+    "early satiety (feeling full rapidly)": "early_satiety",
+    "early satiety": "early_satiety",
+    "cannot finish meals": "early_satiety",
+    "rapid fullness": "early_satiety",
+    "pale / clay-colored stool": "clay_colored_stool",
+    "clay colored stool": "clay_colored_stool",
+    "acholic stool": "clay_colored_stool",
+    "white stool": "clay_colored_stool",
+    "biliary blockage": "clay_colored_stool",
+    "tea-colored / dark brown urine": "dark_urine_liver",
+    "dark urine liver": "dark_urine_liver",
+    "dark urine": "dark_urine_liver",
+    "bilirubin urine": "dark_urine_liver",
+    "fever": "fever",
+    "pyrexia": "fever",
+    "high temperature": "fever",
+    "febrile": "fever",
+    "burning up": "fever",
+    "high fever with chills & confusion (>103\u00b0f)": "high_fever_sepsis",
+    "high fever sepsis": "high_fever_sepsis",
+    "sepsis signs": "high_fever_sepsis",
+    "hyperpyrexia": "high_fever_sepsis",
+    "rigors with delirium": "high_fever_sepsis",
+    "toxic appearance": "high_fever_sepsis",
+    "fatigue / exhaustion": "fatigue",
+    "fatigue": "fatigue",
+    "lethargy": "fatigue",
+    "tiredness": "fatigue",
+    "exhaustion": "fatigue",
+    "low energy": "fatigue",
+    "malaise": "malaise",
+    "chills / shivering": "chills",
+    "chills": "chills",
+    "rigors": "chills",
+    "shivering": "chills",
+    "feeling cold": "chills",
+    "generalized body aches / myalgia": "body_pain",
+    "body pain": "body_pain",
+    "myalgia": "body_pain",
+    "muscle aches": "body_pain",
+    "all over pain": "body_pain",
+    "soreness": "body_pain",
+    "drenching night sweats": "night_sweats",
+    "night sweats": "night_sweats",
+    "soaking bedsheets": "night_sweats",
+    "nocturnal diaphoresis": "night_sweats",
+    "unexplained weight loss": "unexplained_weight_loss",
+    "rapid weight dropping": "unexplained_weight_loss",
+    "cachexia": "unexplained_weight_loss",
+    "swollen lymph nodes (lymphadenopathy)": "swollen_lymph_nodes",
+    "swollen lymph nodes": "swollen_lymph_nodes",
+    "lymphadenopathy": "swollen_lymph_nodes",
+    "lumps in neck": "swollen_lymph_nodes",
+    "glands swollen": "swollen_lymph_nodes",
+    "severe dehydration (sunken eyes, parched)": "severe_dehydration",
+    "severe dehydration": "severe_dehydration",
+    "extremely dry mouth": "severe_dehydration",
+    "no tears": "severe_dehydration",
+    "severe fluid loss": "severe_dehydration",
+    "dizziness on standing": "severe_dehydration",
+    "abnormally low body temp (<95\u00b0f)": "hypothermia",
+    "hypothermia": "hypothermia",
+    "freezing body temp": "hypothermia",
+    "cold skin": "hypothermia",
+    "sudden lip/face swelling + hives (anaphylaxis)": "anaphylaxis_allergy",
+    "anaphylaxis allergy": "anaphylaxis_allergy",
+    "angioedema": "anaphylaxis_allergy",
+    "severe allergic reaction": "anaphylaxis_allergy",
+    "swollen tongue": "anaphylaxis_allergy",
+    "throat closing up": "anaphylaxis_allergy",
+    "general feeling of illness (malaise)": "malaise",
+    "not feeling well": "malaise",
+    "rundown": "malaise",
+    "excessive thirst (polydipsia)": "excessive_thirst",
+    "excessive thirst": "excessive_thirst",
+    "polydipsia": "excessive_thirst",
+    "unquenchable thirst": "excessive_thirst",
+    "diabetic symptom": "excessive_thirst",
+    "excessive hunger (polyphagia)": "excessive_hunger",
+    "excessive hunger": "excessive_hunger",
+    "polyphagia": "excessive_hunger",
+    "constant hunger": "excessive_hunger",
+    "slow-healing sores / wounds": "delayed_healing",
+    "delayed healing": "delayed_healing",
+    "cuts won't heal": "delayed_healing",
+    "diabetic ulcer": "delayed_healing",
+    "heat intolerance": "heat_intolerance",
+    "cannot stand warmth": "heat_intolerance",
+    "hyperthyroid sign": "heat_intolerance",
+    "cold intolerance": "cold_intolerance",
+    "always freezing": "cold_intolerance",
+    "hypothyroid sign": "cold_intolerance",
+    "generalized asthenia / weakness": "generalized_weakness",
+    "generalized weakness": "generalized_weakness",
+    "total body weakness": "generalized_weakness",
+    "frailty": "generalized_weakness",
+    "asthenia": "generalized_weakness",
+    "painful urination (dysuria)": "painful_urination",
+    "painful urination": "painful_urination",
+    "burning pee": "painful_urination",
+    "dysuria": "painful_urination",
+    "stinging during urination": "painful_urination",
+    "frequent urination (frequency)": "frequent_urination",
+    "frequent urination": "frequent_urination",
+    "peeing often": "frequent_urination",
+    "urinary frequency": "frequent_urination",
+    "pollakiuria": "frequent_urination",
+    "blood in urine (hematuria)": "blood_in_urine",
+    "blood in urine": "blood_in_urine",
+    "pink urine": "blood_in_urine",
+    "hematuria": "blood_in_urine",
+    "red urine": "blood_in_urine",
+    "complete inability to urinate (retention)": "inability_to_urinate",
+    "inability to urinate": "inability_to_urinate",
+    "acute urinary retention": "inability_to_urinate",
+    "bladder fullness cannot pee": "inability_to_urinate",
+    "severe flank / kidney pain (renal colic)": "flank_pain_severe",
+    "flank pain severe": "flank_pain_severe",
+    "kidney stone pain": "flank_pain_severe",
+    "lobar colic": "flank_pain_severe",
+    "back flank pain": "flank_pain_severe",
+    "sudden urinary urgency": "urinary_urgency",
+    "urinary urgency": "urinary_urgency",
+    "cannot hold urine": "urinary_urgency",
+    "rush to bathroom": "urinary_urgency",
+    "foul-smelling / cloudy urine": "cloudy_urine",
+    "cloudy urine": "cloudy_urine",
+    "turbid urine": "cloudy_urine",
+    "smelly pee": "cloudy_urine",
+    "urinary incontinence / leaking": "incontinence",
+    "incontinence": "incontinence",
+    "leaking bladder": "incontinence",
+    "enuresis": "incontinence",
+    "waking often at night to urinate": "nocturia",
+    "nocturia": "nocturia",
+    "nighttime urination": "nocturia",
+    "very low urine output (oliguria)": "decreased_urine_output",
+    "decreased urine output": "decreased_urine_output",
+    "oliguria": "decreased_urine_output",
+    "anuria": "decreased_urine_output",
+    "scant urine": "decreased_urine_output",
+    "kidney failure sign": "decreased_urine_output",
+    "lower pelvic discomfort": "pelvic_pain",
+    "pelvic pain": "pelvic_pain",
+    "suprapubic ache": "pelvic_pain",
+    "lower pelvis pressure": "pelvic_pain",
+    "frothy / foamy urine": "foamy_urine",
+    "foamy urine": "foamy_urine",
+    "bubbles in urine": "foamy_urine",
+    "proteinuria indicator": "foamy_urine",
+    "joint pain (arthralgia)": "joint_pain",
+    "joint pain": "joint_pain",
+    "arthralgia": "joint_pain",
+    "aching joints": "joint_pain",
+    "knee pain": "joint_pain",
+    "elbow ache": "joint_pain",
+    "hot / red / swollen joint (septic arthritis)": "joint_swelling",
+    "joint swelling": "joint_swelling",
+    "inflamed joint": "joint_swelling",
+    "gout attack": "joint_swelling",
+    "effusion": "joint_swelling",
+    "lower back pain": "back_pain",
+    "back pain": "back_pain",
+    "lumbago": "back_pain",
+    "lumbar strain": "back_pain",
+    "sore back": "back_pain",
+    "back pain with bowel/bladder numbness (cauda equina)": "cauda_equina_signs",
+    "cauda equina signs": "cauda_equina_signs",
+    "saddle anesthesia": "cauda_equina_signs",
+    "groin numbness": "cauda_equina_signs",
+    "loss of sphincter control": "cauda_equina_signs",
+    "neck pain": "neck_pain",
+    "cervicalgia": "neck_pain",
+    "crick in neck": "neck_pain",
+    "severe muscle spasms / cramps": "muscle_spasms",
+    "muscle spasms": "muscle_spasms",
+    "charley horse": "muscle_spasms",
+    "muscle cramps": "muscle_spasms",
+    "inability to bear weight on leg": "inability_to_bear_weight",
+    "inability to bear weight": "inability_to_bear_weight",
+    "cannot walk": "inability_to_bear_weight",
+    "limping severely": "inability_to_bear_weight",
+    "fracture suspicion": "inability_to_bear_weight",
+    "visible bone / joint deformity": "limb_deformity",
+    "limb deformity": "limb_deformity",
+    "broken bone": "limb_deformity",
+    "dislocated shoulder": "limb_deformity",
+    "compound fracture": "limb_deformity",
+    "morning stiffness > 1 hour": "morning_stiffness",
+    "morning stiffness": "morning_stiffness",
+    "stiff joints in am": "morning_stiffness",
+    "rheumatoid sign": "morning_stiffness",
+    "shoulder pain": "shoulder_pain",
+    "rotator cuff pain": "shoulder_pain",
+    "frozen shoulder": "shoulder_pain",
+    "muscle wasting / atrophy": "muscle_wasting",
+    "muscle wasting": "muscle_wasting",
+    "loss of muscle bulk": "muscle_wasting",
+    "atrophy": "muscle_wasting",
+    "difficulty walking / stumbling": "gait_instability",
+    "gait instability": "gait_instability",
+    "loss of balance walking": "gait_instability",
+    "shuffling gait": "gait_instability",
+    "skin rash / eruption": "skin_rash",
+    "skin rash": "skin_rash",
+    "exanthem": "skin_rash",
+    "dermatitis": "skin_rash",
+    "breakout": "skin_rash",
+    "non-blanching purple spots (petechiae/purpura)": "petechiae_purpura",
+    "petechiae purpura": "petechiae_purpura",
+    "glass test positive": "petechiae_purpura",
+    "meningococcal rash": "petechiae_purpura",
+    "purpuric spots": "petechiae_purpura",
+    "severe itching (pruritus)": "itching_pruritus",
+    "itching pruritus": "itching_pruritus",
+    "pruritus": "itching_pruritus",
+    "itchy skin": "itching_pruritus",
+    "hives / welts (urticaria)": "hives_urticaria",
+    "hives urticaria": "hives_urticaria",
+    "nettle rash": "hives_urticaria",
+    "wheals": "hives_urticaria",
+    "urticaria": "hives_urticaria",
+    "open skin ulcer / sore": "skin_ulcer",
+    "skin ulcer": "skin_ulcer",
+    "pressure sore": "skin_ulcer",
+    "diabetic foot ulcer": "skin_ulcer",
+    "widespread skin blistering": "blisters",
+    "blisters": "blisters",
+    "bullae": "blisters",
+    "peeling skin": "blisters",
+    "stevens-johnson sign": "blisters",
+    "spreading hot red skin (cellulitis)": "cellulitis_redness",
+    "cellulitis redness": "cellulitis_redness",
+    "cellulitis": "cellulitis_redness",
+    "streaking redness": "cellulitis_redness",
+    "warm red patch": "cellulitis_redness",
+    "unexplained easy bruising (ecchymosis)": "bruising_easy",
+    "bruising easy": "bruising_easy",
+    "hematoma": "bruising_easy",
+    "black and blue marks": "bruising_easy",
+    "pale / ashy skin (pallor)": "pale_skin",
+    "pale skin": "pale_skin",
+    "pallor": "pale_skin",
+    "washed out appearance": "pale_skin",
+    "anemic look": "pale_skin",
+    "excessive dry skin (xerosis)": "dry_cracked_skin",
+    "dry cracked skin": "dry_cracked_skin",
+    "xerosis": "dry_cracked_skin",
+    "flaking skin": "dry_cracked_skin",
+    "changing / bleeding mole": "dark_mole_changes",
+    "dark mole changes": "dark_mole_changes",
+    "melanoma abcd sign": "dark_mole_changes",
+    "irregular border mole": "dark_mole_changes",
+    "phlegm": "productive_cough",
+    "high-pitched breathing": "stridor",
+    "pleurisy": "pleuritic_chest_pain",
+    "spinning sensation": "vertigo",
+    "unilateral": "sudden_weakness",
+    "nuchal rigidity": "stiff_neck",
+    "pitting edema": "edema_legs",
+    ">180": "hypertension_spike",
+    "dvt sign": "calf_pain_unilateral",
+    "appendicitis": "rebound_tenderness_rlq",
+    "hematochezia": "bloody_stool",
+    "feeling full rapidly": "early_satiety",
+    ">103\u00b0f": "high_fever_sepsis",
+    "sunken eyes, parched": "severe_dehydration",
+    "<95\u00b0f": "hypothermia",
+    "anaphylaxis": "anaphylaxis_allergy",
+    "frequency": "frequent_urination",
+    "retention": "inability_to_urinate",
+    "renal colic": "flank_pain_severe",
+    "septic arthritis": "joint_swelling",
+    "cauda equina": "cauda_equina_signs",
+    "petechiae": "petechiae_purpura",
+    "purpura": "petechiae_purpura",
+    "ecchymosis": "bruising_easy"
+  },
+  "context_features": [
+    "severity",
+    "duration_days",
+    "acute_onset",
+    "worsening",
+    "age",
+    "comorbidities",
+    "red_flag_count"
+  ],
+  "total_vector_dimension": 139,
+  "classes": {
+    "0": "Tier 1: Immediate Emergency Care",
+    "1": "Tier 2: Prompt Medical Attention (< 24h)",
+    "2": "Tier 3: Routine Care / Self-Care"
+  }
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "TRIAGE-2026-FF3B5C",
+    "dateStr": "29 Nov 2026",
+    "timeStr": "16:51",
+    "symptoms": "Fainting or Loss of Consciousness + Vomiting Blood or Dark Material",
+    "symptomsList": [
+      "Fainting or Loss of Consciousness",
+      "Vomiting Blood or Dark Material"
+    ],
+    "riskLevel": "High",
+    "triageCategory": "Urgent",
+    "urgencyTier": "Tier 1: Immediate Emergency Care",
+    "tierCode": 1,
+    "score": 8.5,
+    "age": 24,
+    "emergencyTriggered": true,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-1F3E1F",
+    "dateStr": "26 Nov 2026",
+    "timeStr": "11:15",
+    "symptoms": "Chest Pain + Cough with Phlegm + Cough",
+    "symptomsList": [
+      "Chest Pain",
+      "Cough with Phlegm",
+      "Cough"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 23,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-5EB4E7",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "11:05",
+    "symptoms": "Headache + Sensitivity to Light (Photophobia) + Sensitivity to Sound (Phonophobia)",
+    "symptomsList": [
+      "Headache",
+      "Sensitivity to Light (Photophobia)",
+      "Sensitivity to Sound (Phonophobia)"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.8,
+    "age": 34,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-7FB9DA",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "11:04",
+    "symptoms": "Diarrhea + Vomiting + Abdominal Pain",
+    "symptomsList": [
+      "Diarrhea",
+      "Vomiting",
+      "Abdominal Pain"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.4,
+    "age": 28,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-7CA211",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "11:04",
+    "symptoms": "Pale / Clay-Colored Stool + Tea-Colored / Dark Brown Urine",
+    "symptomsList": [
+      "Pale / Clay-Colored Stool",
+      "Tea-Colored / Dark Brown Urine"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 24,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-435797",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "11:03",
+    "symptoms": "Fatigue / Exhaustion",
+    "symptomsList": [
+      "Fatigue / Exhaustion"
+    ],
+    "riskLevel": "Low",
+    "triageCategory": "Routine",
+    "urgencyTier": "Tier 3: Routine Care / Self-Care",
+    "tierCode": 3,
+    "score": 1.8,
+    "age": 30,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-B36544",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "11:02",
+    "symptoms": "Chest Pain + Shortness of Breath",
+    "symptomsList": [
+      "Chest Pain",
+      "Shortness of Breath"
+    ],
+    "riskLevel": "High",
+    "triageCategory": "Urgent",
+    "urgencyTier": "Tier 1: Immediate Emergency Care",
+    "tierCode": 1,
+    "score": 9.25,
+    "age": 52,
+    "emergencyTriggered": true,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-280A2F",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "10:44",
+    "symptoms": "Cough + Wheezing",
+    "symptomsList": [
+      "Cough",
+      "Wheezing"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 24,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-E6D148",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "10:41",
+    "symptoms": "Tea-Colored / Dark Brown Urine + Pale / Clay-Colored Stool",
+    "symptomsList": [
+      "Tea-Colored / Dark Brown Urine",
+      "Pale / Clay-Colored Stool"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 24,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-DF1E72",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "10:40",
+    "symptoms": "Cough + Wheezing",
+    "symptomsList": [
+      "Cough",
+      "Wheezing"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 24,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-5C8B5F",
+    "dateStr": "23 Nov 2026",
+    "timeStr": "09:50",
+    "symptoms": "Cough + Wheezing",
+    "symptomsList": [
+      "Cough",
+      "Wheezing"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "tierCode": 2,
+    "score": 5.0,
+    "age": 24,
+    "emergencyTriggered": false,
+    "isDemo": false
+  },
+  {
+    "id": "TRIAGE-2026-DEMO01",
+    "dateStr": "05 Oct 2026",
+    "timeStr": "14:20",
+    "symptoms": "Headache + Fever",
+    "symptomsList": [
+      "Headache",
+      "Fever"
+    ],
+    "riskLevel": "Moderate",
+    "triageCategory": "Prompt",
+    "urgencyTier": "Tier 2: Prompt Medical Attention (< 24h)",
+    "score": 3.8,
+    "age": 24,
+    "isDemo": true
+  },
+  {
+    "id": "TRIAGE-2026-DEMO02",
+    "dateStr": "03 Oct 2026",
+    "timeStr": "09:45",
+    "symptoms": "Cough + Fatigue",
+    "symptomsList": [
+      "Cough",
+      "Fatigue"
+    ],
+    "riskLevel": "Low",
+    "triageCategory": "Routine",
+    "urgencyTier": "Tier 3: Routine Care / Self-Care",
+    "score": 1.8,
+    "age": 24,
+    "isDemo": true
+  }
+]

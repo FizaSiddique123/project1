@@ -51,8 +51,8 @@ const server = http.createServer((req, res) => {
     pathname = '/dashboard.html';
   }
 
-  // Optional reverse proxy for /api to avoid any CORS complications
-  if (pathname.startsWith('/api/')) {
+  // Optional reverse proxy for /api and /health to avoid any CORS complications
+  if (pathname.startsWith('/api/') || pathname === '/health') {
     const proxyReq = http.request(
       `${BACKEND_URL}${req.url}`,
       {
